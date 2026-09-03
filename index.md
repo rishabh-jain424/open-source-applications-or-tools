@@ -40,7 +40,7 @@
 | Name | Description | Link |
 |---|---|---|
 | Detectron2 | Detectron2 is FAIR's next-generation platform for object detection and segmentation. | [Go!](https://github.com/facebookresearch/detectron2) |
-| DevProjex | Cross-platform GUI and CLI for selecting project files and exporting structured, token-counted context for AI assistants with Smart Ignore and preview. | [Go!](https://github.com/Avazbek22/DevProjex) |
+| DevProjex | Builds controlled, redacted, token-efficient repository context for AI workflows through GUI, TUI, CLI, and a read-only MCP server. | [Go!](https://github.com/Avazbek22/DevProjex) |
 | TensorFlow | TensorFlow is a free and open-source software library for dataflow and differentiable programming across a range of tasks. | [Go!](https://www.tensorflow.org/) |
 
 ### Mobile Development

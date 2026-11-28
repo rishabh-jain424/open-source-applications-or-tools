@@ -133,6 +133,7 @@ Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/d
     <td align="center"><a href="https://github.com/buirkan"><img src="https://avatars2.githubusercontent.com/u/22250499?v=4" width="100px;" alt=""/><br /><sub><b>Felipe Silva</b></sub></a><br /><a href="https://github.com/rishabh-jain424/open-source-applications-or-tools/commits?author=buirkan" title="Documentation">📖</a></td>
     <td align="center"><a href="https://github.com/VIJAYSVE"><img src="https://avatars3.githubusercontent.com/u/13599639?v=4" width="100px;" alt=""/><br /><sub><b>Vijay Verma</b></sub></a><br /><a href="https://github.com/rishabh-jain424/open-source-applications-or-tools/commits?author=VIJAYSVE" title="Documentation">📖</a></td>
     <td align="center"><a href="https://github.com/adata111"><img src="https://avatars2.githubusercontent.com/u/59600955?v=4" width="100px;" alt=""/><br /><sub><b>adata111</b></sub></a><br /><a href="https://github.com/rishabh-jain424/open-source-applications-or-tools/commits?author=adata111" title="Documentation">📖</a></td>
+    <td align="center"><a href="https://github.com/Avazbek22"><img src="https://avatars2.githubusercontent.com/u/84025676?v=4" width="100px;" alt=""/><br /><sub><b>Avazbek Olimov</b></sub></a><br /><a href="https://github.com/rishabh-jain424/open-source-applications-or-tools/commits?author=Avazbek22" title="Documentation">📖</a></td>
   </tr>
 </table>
 

@@ -61,6 +61,8 @@
 |---|---|---|
 | Wit.ai | Developed by Facebook to build Natural Language Experiences. | [Go!](https://wit.ai/) |
 | Botpress | Botpress is an open-source all-in-one bot creation platform that provides all the tools needed to build, debug and deploy AI-based conversational assistants. | [Go!](https://botpress.com/) |
+| VideoDownloaderBot | Self-hosted Telegram media downloader with Docker installation, automatic Git updates, nightly yt-dlp maintenance, and rollback. | [Go!](https://github.com/Avazbek22/VideoDownloaderBot) |
+| LinkDownloaderBotForGroups | Self-hosted Telegram group automation for replacing supported video links with native posts, with caching and rollback-safe updates. | [Go!](https://github.com/Avazbek22/LinkDownloaderBotForGroups) |
 
 ### Voice App
 
